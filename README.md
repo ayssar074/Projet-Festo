@@ -15,8 +15,7 @@ JOURNAL.md     historique des versions publiées
 
 ##Auteur
 
-Ayssar Mahjoub
-Baptiste Saulet Moes
+Ayssar Mahjoub - Baptiste Saulet Moes
 
 Projet réalisé dans le cadre du BUT Génie Électrique et Informatique Industrielle (GEII), parcours Automatisme et Informatique Industrielle (AII) de l'IUT d'Annecy.
 
