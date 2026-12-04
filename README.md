@@ -13,7 +13,7 @@ JOURNAL.md     historique des versions publiées
 ```
 
 
-##Auteur
+## Auteur
 
 Ayssar Mahjoub - Baptiste Saulet Moes
 
