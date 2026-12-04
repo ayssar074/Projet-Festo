@@ -8,7 +8,7 @@ Automate **ET 200S CPU** pour la partie operative, supervision avec un pupitre o
 ## Organisation du dépôt
 
 ```
-docs/          sujet, table des E/S et autres document permetant la comprehension 
+docs/          sujet de la SAÉ, table des entrées/sorties (E/S), schémas et autres documents techniques nécessaires à la compréhension du système et de son fonctionnement.
 JOURNAL.md     historique des versions publiées
 ```
 
