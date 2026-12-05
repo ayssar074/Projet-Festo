@@ -3,7 +3,11 @@
 Automatisation d'un bras de transfert + poste de distribution/convoyeur Festo.
 Automate **ET 200S CPU** pour la partie operative, supervision avec un pupitre operateur gere avec un **S7-1200** et d'un panel constructeur **KTP700 Basic**
 
+## Aperçu
 
+### Installation
+
+![Installation Festo](Images/Festo.jpeg)
 
 ## Organisation du dépôt
 
