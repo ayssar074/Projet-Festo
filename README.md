@@ -1,6 +1,10 @@
+<sub> <img src="https://github.com/ayssarmah/Projet-Festo/blob/main/Images/logo_IUT_Annecy_RVB.png" width="300"> </sub> 
+
 <div align="center">
 
-#  Projet Festo 
+
+## Projet Festo 
+
 
 **Automatisation d'un bras de transfert et d'un poste de distribution / convoyeur Festo**
 Pilotage par automates Siemens · Supervision WinCC RunTime · Mise en œuvre du GEMMA
