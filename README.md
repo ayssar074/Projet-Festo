@@ -5,10 +5,6 @@
 
 ## Projet Festo 
 
-
-**Automatisation d'un bras de transfert et d'un poste de distribution / convoyeur Festo**
-Pilotage par automates Siemens · Supervision WinCC RunTime · Mise en œuvre du GEMMA
-
 ![TIA Portal](https://img.shields.io/badge/TIA%20Portal-V17-009999?style=for-the-badge&logo=siemens&logoColor=white)
 ![Siemens](https://img.shields.io/badge/ET%20200S%20CPU%20%2B%20S7--1200-Siemens-009999?style=for-the-badge)
 ![Profinet](https://img.shields.io/badge/R%C3%A9seau-PROFINET-0066B3?style=for-the-badge)
