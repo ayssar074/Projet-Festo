@@ -1,7 +1,7 @@
-<sub> <img src="https://github.com/ayssarmah/Projet-Festo/blob/main/Images/logo_IUT_Annecy_RVB.png" width="300"> </sub> 
+
 
 <div align="center">
-
+<sub> <img src="https://github.com/ayssarmah/Projet-Festo/blob/main/Images/logo_IUT_Annecy_RVB.png" width="300"> </sub> 
 
 ## Projet Festo 
 
