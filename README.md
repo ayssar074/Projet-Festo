@@ -101,5 +101,6 @@ Projet-Festo/
 | **Baptiste Saulet Moës** | [LinkedIn](https://www.linkedin.com/in/baptiste-saulet-mo%C3%ABs-b90a08435/) |
 
 <div align="center">
-<sub>Projet réalisé dans le cadre du <b>BUT Génie Électrique et Informatique Industrielle (GEII)</b>, parcours Automatisme et Informatique Industrielle (AII) — IUT d'Annecy, Université Savoie Mont Blanc · 2026-2027</sub>
+<sub>Projet réalisé dans le cadre du <b>BUT Génie Électrique et Informatique Industrielle (GEII)</b>, parcours Automatisme et Informatique Industrielle (AII) IUT d'Annecy, Université Savoie Mont Blanc · 2026-2027</sub>
+  <sub> IUT d'Annecy, Université Savoie Mont Blanc · 2026-2027 </sub>
 </div>
