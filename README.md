@@ -11,7 +11,7 @@ Automate **ET 200S CPU** pour la partie operative, supervision avec un pupitre o
 Projet-Festo/
 │
 ├── docs/
-│   ├── Sujet - Tables des E/S -Documentation-technique
+│   ├── Sujet - Tables des E/S -Documentation technique
 │
 ├── TIA-Portal/
 │   └── Fichiers TIA portal du projet
