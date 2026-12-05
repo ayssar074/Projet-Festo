@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏭 Projet Festo — SAÉ PJ8
+#  Projet Festo 
 
 **Automatisation d'un bras de transfert et d'un poste de distribution / convoyeur Festo**
 Pilotage par automates Siemens · Supervision WinCC RunTime · Mise en œuvre du GEMMA
@@ -99,6 +99,8 @@ Projet-Festo/
 | **Baptiste Saulet Moës** | [LinkedIn](https://www.linkedin.com/in/baptiste-saulet-mo%C3%ABs-b90a08435/) |
 
 <div align="center">
-<sub>Projet réalisé dans le cadre du <b>BUT Génie Électrique et Informatique Industrielle (GEII)</b>, parcours Automatisme et Informatique Industrielle (AII) IUT d'Annecy, Université Savoie Mont Blanc · 2026-2027</sub>
-  <sub> IUT d'Annecy, Université Savoie Mont Blanc · 2026-2027 </sub>
+<sub>Projet réalisé dans le cadre du <b>BUT Génie Électrique et Informatique Industrielle (GEII)</b>, parcours Automatisme et Informatique Industrielle (AII)</sub>
+</div>
+<div align="center">
+<sub> IUT d'Annecy, Université Savoie Mont Blanc · 2026-2027 </sub>
 </div>
