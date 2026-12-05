@@ -91,16 +91,16 @@ Projet-Festo/
    ```bash
    git clone https://github.com/ayssarmah/Projet-Festo.git
    ```
-2. Ouvrir `TIA-Portal/Projet SAe Festo.ap17` avec **TIA Portal V17** (ou une version plus récente, qui proposera de mettre le projet à niveau).
+2. Ouvrir `TIA-Portal/Projet SAe Festo.ap17` avec **TIA Portal V17** (ou une version plus récente).
 
 ---
 
 ## 👥 Auteurs
 
-| | |
-|---|---|
-| **Ayssar Mahjoub** | [@ayssarmah](https://github.com/ayssarmah) |
-| **Baptiste Saulet Moës** | [LinkedIn](https://www.linkedin.com/in/baptiste-saulet-mo%C3%ABs-b90a08435/) |
+| | | |
+|---|---|---|
+| **Ayssar Mahjoub** | [LinkedIn](https://fr.linkedin.com/in/ayssar-mahjoub) | [Github](https://github.com/ayssarmah) |
+| **Baptiste Saulet Moës** | [LinkedIn](https://www.linkedin.com/in/baptiste-saulet-mo%C3%ABs-b90a08435/) | [Github](https://github.com/baptiste010) |
 
 <div align="center">
 <sub>Projet réalisé dans le cadre du <b>BUT Génie Électrique et Informatique Industrielle (GEII)</b>, parcours Automatisme et Informatique Industrielle (AII)</sub>
