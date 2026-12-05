@@ -19,11 +19,7 @@ Pilotage par automates Siemens · Supervision WinCC RunTime · Mise en œuvre du
 ## 📑 Sommaire
 
 - [Présentation](#-présentation)
-- [Objectifs](#-objectifs)
 - [Architecture matérielle](#-architecture-matérielle)
-- [Architecture réseau](#-architecture-réseau)
-- [Entrées / sorties](#-entrées--sorties)
-- [Avancement](#-avancement)
 - [Documentation (wiki)](#-documentation-wiki)
 - [Organisation du dépôt](#-organisation-du-dépôt)
 - [Ouvrir le projet](#-ouvrir-le-projet)
@@ -67,6 +63,7 @@ Le détail de chaque étape se trouve dans le **[wiki du projet](https://github.
 
 ---
 
+
 ## 🗂️ Organisation du dépôt
 
 ```text
@@ -82,6 +79,7 @@ Projet-Festo/
 │   └── Projet SAe Festo.ap17         # Projet TIA Portal V17
 └── README.md
 ```
+
 
 ## 🚀 Ouvrir le projet
 
