@@ -50,7 +50,7 @@ La partie opérative est commandée par un **ET 200S CPU**. Un **S7-1200** gère
 | <img src="Images/KTP700%20Basic%20illustration%20.png" width="250"> | **KTP700 Basic** | Pupitre tactile constructeur |
 | <img src="Images/Panel%20PC%20illustration.png" width="250"> | **Panel PC (WinCC RunTime)** | Poste de pilotage et de supervision |
 | <img src="Images/Festo%20illustration%20.png" width="250"> | **Maquette Festo** | Partie opérative : magasin, éjecteur, convoyeur, bras de transfert |
-| <img src="Images/Interface%20de%20supervision%20illustration.png" width="250"> | **Interface de supervision** | Partie supervision : Controler |
+| <img src="Images/Interface%20de%20supervision%20illustration.png" width="250"> | **Interface de supervision** | Partie supervision : Contrôler et transmettre les informations avec les boutons |
 
 
 ---
